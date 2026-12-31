@@ -1,11 +1,12 @@
 # Skills
 
-Portable [Agent Skills](https://agentskills.io/specification) for working through ideas with an agent. Each skill works independently. No build step, scripts or additional runtime dependencies are required.
+Portable [Agent Skills](https://agentskills.io/specification) for project discovery and repository guidance. Each skill works independently. No build step, scripts or additional runtime dependencies are required.
 
 ## Catalogue
 
 | Skill | When to use it | Result |
 | --- | --- | --- |
+| [agents-md](skills/agents-md/SKILL.md) | You want to create, review or maintain `AGENTS.md` files. | Focused repository instructions or a review with recommended changes. |
 | [discover](skills/discover/SKILL.md) | You have an idea or problem but need to clarify the need, requirements and boundaries before design. | A concise alignment checkpoint for your confirmation, not a design or implementation plan. |
 
 ## Install in pi
@@ -45,7 +46,7 @@ For local development, run `pi install ./skills` from the parent of a checkout n
 
 ## Install one skill or use another harness
 
-Copy the entire `skills/discover/` directory into a supported skill location. For pi, the resulting file can be `~/.agents/skills/discover/SKILL.md` (shared) or `~/.pi/agent/skills/discover/SKILL.md` (pi only). Update manual copies by replacing the directory with a reviewed version.
+Copy the entire directory of the chosen skill (e.g. `skills/agents-md/` or `skills/discover/`) into a supported skill location. For pi, the resulting file for `discover` can be `~/.agents/skills/discover/SKILL.md` (shared) or `~/.pi/agent/skills/discover/SKILL.md` (pi only). Update manual copies by replacing the directory with a reviewed version.
 
 Other Agent Skills clients can use the same directory. Follow the client's discovery and invocation conventions; `/skill:discover` is pi syntax. Repository maintenance instructions in `AGENTS.md` are not required to run a skill.
 
