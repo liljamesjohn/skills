@@ -13,8 +13,7 @@ overhead and straightforward maintenance.
 - Prefer standard Markdown and native harness capabilities. Introduce scripts,
   dependencies, harness-specific features or supporting files only when they
   solve a demonstrated problem.
-- Keep installation instructions and the skill catalogue in `README.md`.
-  Keep workflow instructions in their respective skills.
+- Keep workflow instructions in their respective skills.
 
 ## Writing and maintaining instructions
 
