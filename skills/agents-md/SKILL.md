@@ -5,8 +5,9 @@ description: Create, review and maintain AGENTS.md files. Use when drafting, aud
 
 # AGENTS.md
 
-Help agents make better decisions with minimal persistent context. Write
-behavioural guidance, not a repository summary.
+Improve agent decisions with the least persistent context. Start by asking
+what can be removed, consolidated or simplified. Trust capable agents to
+reason, explore the repository and apply sensible defaults.
 
 ## Establish scope and evidence
 
@@ -19,50 +20,53 @@ Distinguish requirements from observed conventions. One implementation
 does not establish a policy. Before adding a rule after a failure, identify
 what went wrong and whether different guidance would have prevented it.
 
-## Select instructions
+## Decide what earns its place
 
-Ask what an agent would likely get wrong or spend time rediscovering without
-an instruction. Weigh that cost against the context it occupies and the work,
-restrictions or interruptions it adds.
+Apply the same test to existing and proposed instructions: what would a
+capable agent likely get wrong, overlook or repeatedly spend significant
+effort rediscovering without this guidance?
 
-- Keep non-obvious facts and constraints that change decisions. Omit generic
-  advice, temporary details and readily discoverable information unless
+Keep an instruction only when the expected benefit justifies its persistent
+context, additional work and restrictions on judgement.
+
+- Remove generic advice, obvious conventions, temporary details and
+  information readily available from authoritative sources, unless
   overlooking it would be costly.
-- State each requirement once, at the narrowest scope that reaches agents
-  before they need it. Say when to consult specialised procedures rather
-  than copying them. Keep any prerequisites visible before that step.
+- Consolidate overlapping guidance. State each requirement once, at the
+  narrowest scope that reaches agents before they need it.
+- Prefer a brief pointer to authoritative guidance over reproducing it.
+  Keep prerequisites visible before they matter.
+
+Remove a project requirement only with evidence it no longer applies.
+Silence in newer documentation is not enough.
 
 ## Write and revise
 
-Say when the rule applies and what to do. Include completion criteria where
-relevant and explain why if it changes how to apply the rule. Prescribe
-steps only when execution or order matters.
+Prefer deletion or consolidation to rewriting, and revision to adding
+another rule. Preserve the strength, conditions and exceptions of each
+requirement.
 
-For example, if only API routes need token refresh, replace “Always use the
-shared auth helper” with “In API routes, use the shared auth helper so expired
-tokens are refreshed.” Do not narrow a genuine project-wide requirement.
+State when guidance applies and the intended outcome. Explain why when
+it changes how to apply the rule. Prescribe steps only when execution or
+order matters. Use examples only when they clarify a decision more
+economically than prose.
 
-Use examples when they clarify a decision better than prose alone. Rather
-than copying a maintained example, point to it and name the pattern that
-matters: “For new importers, follow the row-level error reporting in the CSV
-importer.”
-
-Revise existing guidance before adding rules. Preserve valid requirements,
-including their strength, conditions and exceptions. Remove duplication and
-obsolete advice. When agent capabilities change, reassess workarounds without
-discarding independent project constraints.
+Reassess workarounds as projects and agent capabilities evolve. Do not
+retain instructions solely to compensate for limitations that no longer
+apply.
 
 Instructions do not grant permissions or guarantee compliance. Flag hard
-requirements that rely solely on agent compliance. For example, “Ask before
-deploying” cannot guarantee that every deployment has approval.
+requirements that rely solely on agent compliance.
 
 ## Deliver and verify
 
-- **Create:** Draft the smallest useful set of supported instructions. Do not
-  invent rules to fill a template.
-- **Review:** Report material findings, their behavioural consequences and
-  recommended changes. Do not edit unless requested.
-- **Maintain:** Change only affected guidance. Preserve unrelated requirements.
+- **Create:** Draft the smallest useful set of supported instructions.
+  Do not invent rules to fill a template.
+- **Review:** Prioritise opportunities to remove, consolidate or simplify
+  guidance. Report material findings and their behavioural consequences.
+  Do not edit unless requested.
+- **Maintain:** Prune affected guidance before adding to it. Preserve
+  unrelated requirements.
 
 Verify claims, commands and references. Check for conflicts, omissions and
 unintended changes in meaning. For material changes, consider a task where
