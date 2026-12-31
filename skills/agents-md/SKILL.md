@@ -15,8 +15,9 @@ Inspect relevant project documentation, configuration, code and workflows
 as needed to establish requirements and verify claims.
 
 Distinguish explicit requirements from observed conventions. Do not invent
-policies or generalise isolated examples. Resolve material uncertainty from
-available evidence before asking the user.
+policies or generalise isolated examples. When addressing a failure, establish
+its cause and whether written guidance would prevent it. Resolve material
+uncertainty from available evidence before asking the user.
 
 When placement or precedence depends on how an agent discovers instructions,
 verify the relevant behaviour rather than assuming it is universal.
@@ -24,7 +25,9 @@ verify the relevant behaviour rather than assuming it is universal.
 ## Select instructions
 
 For each proposed or existing instruction, consider what an agent might do
-incorrectly, inefficiently or unnecessarily without it.
+incorrectly, inefficiently or unnecessarily without it. Weigh the benefit
+against both persistent context and the work, restrictions or interruptions
+it introduces.
 
 - Retain guidance that changes a meaningful decision, supplies non-obvious
   knowledge, prevents a consequential mistake or avoids repeated investigation.
@@ -38,14 +41,21 @@ incorrectly, inefficiently or unnecessarily without it.
 ## Write and revise
 
 Use direct, specific language. Make applicability, required behaviour and
-completion criteria clear where relevant. Prescribe procedures only when
-their sequence or execution matters.
+completion criteria clear where relevant. Explain why when it changes how
+an instruction should be interpreted or applied. Prescribe procedures only
+when their sequence or execution matters.
 
 Preserve the intent, strength, conditions and exceptions of valid requirements.
 Revise or consolidate existing guidance before adding instructions. Remove
 obsolete or redundant material.
 
+Reassess workarounds for earlier agent limitations when relevant capabilities
+change. Preserve requirements that remain justified independently of those
+limitations.
+
 Do not present written instructions as enforceable permissions or guarantees.
+Flag requirements that depend on reliable enforcement but rely solely on
+agent compliance.
 
 ## Deliver and verify
 
@@ -59,6 +69,7 @@ Do not present written instructions as enforceable permissions or guarantees.
 Check factual claims, commands and references against available evidence.
 Check for conflicts, omissions and unintended changes in meaning. For material
 changes, consider representative tasks where the guidance should affect
-behaviour and where it should not.
+behaviour and where it should not. Where practical, compare with previous or
+unguided behaviour, including unnecessary work and interaction.
 
 Report the result, what was verified and any material uncertainty.
