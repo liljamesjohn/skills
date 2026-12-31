@@ -45,6 +45,11 @@ completion criteria clear where relevant. Explain why when it changes how
 an instruction should be interpreted or applied. Prescribe procedures only
 when their sequence or execution matters.
 
+Use examples when they clarify a consequential ambiguity or communicate the
+intended behaviour more effectively than prose alone. Prefer references to
+representative, maintained examples over duplicating them. Make clear which
+aspects matter.
+
 Preserve the intent, strength, conditions and exceptions of valid requirements.
 Revise or consolidate existing guidance before adding instructions. Remove
 obsolete or redundant material.
